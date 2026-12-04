@@ -1,0 +1,40 @@
+03:12:59 budget pace: 5 calls/min, 1 min to reset, slots allowed 54
+03:13:13 writer head: use #124918 matched=no ms=3048
+03:13:15 budget (App token, limit 15000): core 15000, graphql 9798, queue 28099, busy 54/54
+03:13:15 review disk: 20894 MB free, checkout budget 54
+03:13:29 budget (App token, limit 15000): core 14999, graphql 10000, queue 28106, busy 54/54
+03:13:30 review disk: 20894 MB free, checkout budget 54
+03:13:45 budget (App token, limit 15000): core 14997, graphql 9998, queue 28106, busy 16/54
+03:13:45 review disk: 23427 MB free, checkout budget 54
+03:13:45 budget pace: 5 calls/min, 60 min to reset, slots allowed 54
+03:14:00 budget (App token, limit 15000): core 14958, graphql 9985, queue 28106, busy 54/54
+03:14:00 review disk: 22571 MB free, checkout budget 54
+03:14:00 budget pace: 55 calls/min, 60 min to reset, slots allowed 54
+03:14:14 budget (App token, limit 15000): core 14957, graphql 9985, queue 28028, busy 54/54
+03:14:14 review disk: 21876 MB free, checkout budget 54
+03:14:14 budget pace: 38 calls/min, 60 min to reset, slots allowed 54
+03:14:30 budget (App token, limit 15000): core 14950, graphql 9985, queue 28028, busy 54/54
+03:14:30 review disk: 21100 MB free, checkout budget 54
+03:14:31 budget pace: 34 calls/min, 59 min to reset, slots allowed 54
+backlog: 5 pull requests in this batch
+backlog: backlog batch: reusing private checkout (2945 MiB on disk)
+03:14:44 writer head: use #145260 matched=yes ms=393
+03:14:44 writer head: use #144388 matched=no ms=3228
+03:14:44 writer head: use #139900 matched=no ms=3232
+03:14:44 writer head: use #143182 matched=no ms=2441
+03:14:44 writer head: use #144491 matched=no ms=3228
+03:14:44 writer head: use #141420 matched=no ms=3335
+03:14:44 writer head: use #139207 matched=no ms=3328
+03:14:44 writer head: use #139766 matched=no ms=3296
+03:14:44 writer head: use #144880 matched=yes ms=815
+03:14:45 budget (App token, limit 15000): core 14940, graphql 9982, queue 28020, busy 54/54
+03:14:45 review disk: 20462 MB free, checkout budget 54
+03:14:45 budget pace: 36 calls/min, 59 min to reset, slots allowed 54
+03:14:47 writer head: use #145438 matched=no ms=3716
+03:14:47 writer head: use #145266 matched=no ms=3884
+03:14:47 writer head: use #145475 matched=no ms=3344
+03:14:52 writer head: use #144804 matched=no ms=3141
+03:14:53 writer head: use #136176 matched=no ms=3080
+03:14:55 writer head: use #145450 matched=yes ms=124
+03:15:00 budget (App token, limit 15000): core 15000, graphql 9967, queue 28020, busy 54/54
+03:15:00 review disk: 20428 MB free, checkout budget 54
